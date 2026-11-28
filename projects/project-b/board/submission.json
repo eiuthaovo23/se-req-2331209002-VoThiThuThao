@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:34:00.800Z",
+  "savedAt": "2026-11-28T07:37:27.762Z",
   "groups": [
     {
       "id": "6d8487ab-a4d9-491d-a54e-609fe089ce5d",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "fd5d6bc8-ab19-4b1c-9d8a-3888a5a0c3ad",
+      "title": "US001 - Create Textbook Listing",
+      "description": "As a Student, I want to create a textbook listing by entering its details or scanning its barcode, so that other students can find my textbook.\n\nAcceptance Criteria:\n- Students can enter the title, ISBN, condition, and price.\n- Students can scan the barcode using a phone camera.\n- The system displays scanned information for confirmation.\n- Students can publish a listing when all required details are provided.",
+      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "The requirement is vague because it does not specify which .edu email domains are accepted or how the system verifies email ownership. The system needs clear rules for email validation and account verification.",
     "ambiguity2": "The requirement is vague because it does not specify the complete list of approved Safe Exchange Zones, how users select a location, or what happens if no suitable zone is available. The system needs clear rules for selecting and managing safe exchange locations.",
