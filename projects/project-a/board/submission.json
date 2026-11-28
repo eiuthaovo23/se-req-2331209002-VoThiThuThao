@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:30:39.065Z",
+  "savedAt": "2026-11-28T08:40:06.472Z",
   "groups": [
     {
       "id": "6d8487ab-a4d9-491d-a54e-609fe089ce5d",
@@ -51,7 +51,7 @@
     {
       "id": "c7fa1834-5d02-45cc-8d4d-ee260949458d",
       "title": "US004 - Override Course Prerequisites",
-      "description": "As an Advisor, I want to override course prerequisites when special permission is granted, so that I can support students with exceptional circumstances.\n\nAcceptance Criteria:\n- Only authorized advisors can override prerequisites.\n- The advisor must provide a reason for the override.\n- The system records the advisor, student, course, and time of the override.\n- The system displays a confirmation after a successful override.",
+      "description": "As an Advisor, I want to override prerequisites with special permission, so that I can support students with exceptional circumstances.\n\nAcceptance Criteria:\n- Only authorized advisors can override prerequisites.\n- The advisor must provide a reason.\n- Special permission must be approved by an authorized academic authority.\n- The system rejects overrides without approval.\n- The system records the advisor, student, course, and time.\n- The system confirms successful overrides.",
       "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
       "status": "todo",
       "type": "User Story",
@@ -67,14 +67,44 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": ""
+    },
+    {
+      "id": "41c9ccf2-ad87-4039-9cf3-0e478fcf81af",
+      "title": "NFR Epic 1: Security: The system must protect student data and ensure that student",
+      "description": "Security: The system must protect student data and ensure that students can only access their own academic schedules. Unauthorized access to another student's schedule must be prevented.",
+      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "ac937c6e-554a-41cb-a043-2640d9e95d57",
+      "title": "NFR Epic 2: Auditability: The system must record every manual prerequisite overrid",
+      "description": "Auditability: The system must record every manual prerequisite override, including the advisor's identity, the affected student, the course, and the time of the action. These records must be available for auditing.",
+      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "ad9f8e19-aa76-4a83-b933-11aab301e218",
+      "title": "NFR Epic 3: Usability: The system must provide a user-friendly interface that allo",
+      "description": "Usability: The system must provide a user-friendly interface that allows students to view the course catalog and drag and drop courses into a calendar. Students should be able to add a course to their academic schedule within 2 minutes without assistance.",
+      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
     }
   ],
   "analysis": {
     "ambiguity1": "The requirement is vague because it does not specify exactly when the warning should appear, how the warning should be displayed, or whether students can disable it. The system needs clear rules for handling 8:00 AM classes.",
     "ambiguity2": "The requirement is vague because it does not define what qualifies as special permission, who can approve it, or what conditions must be met before an advisor can override a prerequisite. The system needs clear authorization rules and approval procedures.",
-    "conflictSolution": "The system should separate academic planning from actual course enrollment. Students can add courses to their four-year roadmap even if seat availability is unknown. However, before actual enrollment, the system must check the live database and prevent students from enrolling in courses that are full. This solution allows students to plan ahead while ensuring accurate enrollment information.",
+    "conflictSolution": "Students want to add courses to their four-year roadmap even when seat availability is unknown, so they can plan their academic schedules in advance. However, the Academic Administration requires the system to prevent students from enrolling in courses that are already full. The system should separate academic planning from actual course enrollment. Students can add courses to their roadmap without checking seat availability. However, before actual enrollment, the system must check the live database and prevent enrollment in courses that are full. This solution allows students to plan ahead while ensuring accurate enrollment information.",
     "nfr1": "Security: The system must protect student data and ensure that students can only access their own academic schedules. Unauthorized access to another student's schedule must be prevented.",
     "nfr2": "Auditability: The system must record every manual prerequisite override, including the advisor's identity, the affected student, the course, and the time of the action. These records must be available for auditing.",
-    "nfr3": "Usability: The system must provide a user-friendly interface that allows students to easily view the course catalog and drag and drop courses into a calendar to plan their academic schedules."
+    "nfr3": "Usability: The system must provide a user-friendly interface that allows students to view the course catalog and drag and drop courses into a calendar. Students should be able to add a course to their academic schedule within 2 minutes without assistance."
   }
 }
