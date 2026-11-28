@@ -1,98 +1,98 @@
 {
-  "savedAt": "2026-11-28T08:02:37.091Z",
+  "savedAt": "2026-11-28T08:25:33.260Z",
   "groups": [
     {
-      "id": "6d8487ab-a4d9-491d-a54e-609fe089ce5d",
+      "id": "ade19c5e-e878-417e-963d-e2777b74e4c3",
       "name": "Blockers",
       "color": "#2563eb"
     },
     {
-      "id": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
+      "id": "216232d1-38fb-4a15-ae9f-09ce5ccdf316",
       "name": "Standard Work",
       "color": "#059669"
     },
     {
-      "id": "e6ad8bad-7284-42d2-9e22-c0ef50cc9d9a",
+      "id": "d2386b36-405e-4e19-8675-ebfca1047399",
       "name": "Minors",
       "color": "#d97706"
     }
   ],
   "tickets": [
     {
-      "id": "fd5d6bc8-ab19-4b1c-9d8a-3888a5a0c3ad",
-      "title": "US001 - Place Food Order",
-      "description": "As a Student, I want to order food using my phone while walking to the cafeteria, so that I can avoid waiting in long queues.\n\nAcceptance Criteria:\n- Students can view the cafeteria menu on their phones.\n- Students can select food items and quantities.\n- The system displays the order summary and total price.\n- Students can submit their orders.\n- The kitchen display shows incoming orders.",
-      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
+      "id": "d0c9a931-e411-4093-8828-cdc821bc4d1c",
+      "title": "US001 – Place Food Order",
+      "description": "As a Student, I want to select food items and place an order through the system, so that I can conveniently order food from the cafeteria.\n\nAcceptance Criteria:\n- The system displays the available food items and their prices.\n- The student can select one or more food items.\n- The student can specify the quantity of each selected item.\n- The system displays the order summary and total price.\n- The student can submit the order successfully.\n- The submitted order appears on the kitchen display.",
+      "groupId": "216232d1-38fb-4a15-ae9f-09ce5ccdf316",
       "status": "todo",
       "type": "User Story",
       "priority": "High",
       "owner": ""
     },
     {
-      "id": "ee610281-5e82-4e4d-90cc-e1d8c54ff0bc",
-      "title": "US002 - Filter Menu by Allergens",
-      "description": "As a Student with a nut allergy, I want to filter menu items by allergens, so that I can avoid unsafe food.\n\nAcceptance Criteria:\n- Students can select the \"No Peanuts\" filter.\n- The system hides all items containing peanuts.\n- Peanut butter cookies are excluded from the filtered menu.\n- Students can view allergen information for each item.",
-      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
+      "id": "81b507c7-e8d2-493a-ba8c-1fc61ef7bf97",
+      "title": "US002 – Filter Menu by Allergens",
+      "description": "As a Student, I want to filter food items by allergens, so that I can avoid ordering food containing ingredients I am allergic to.\n\nAcceptance Criteria:\n- The system provides allergen filter options.\n- The student can select the \"No Peanuts\" filter.\n- The system hides all food items containing peanuts.\n- Peanut butter cookies must not appear when the \"No Peanuts\" filter is selected.\n- The system displays allergen information for each food item.",
+      "groupId": "216232d1-38fb-4a15-ae9f-09ce5ccdf316",
       "status": "todo",
       "type": "User Story",
       "priority": "High",
       "owner": ""
     },
     {
-      "id": "e62d0759-69f3-433a-9bf7-31fec2d692b7",
-      "title": "US003 - Receive Discount Notifications",
-      "description": "As a Student, I want to receive notifications about daily special discounts, so that I can discover available offers.\n\nAcceptance Criteria:\n- The system sends a notification at 11:30 AM.\n- The notification displays the daily special.\n- The notification includes discount information.\n- Students can open the notification to view the offer.",
-      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
+      "id": "bf2bb18c-f64e-46ee-88b5-55fb50886822",
+      "title": "US003 – Receive Discount Notifications",
+      "description": "As a Student, I want to receive notifications about daily food discounts, so that I can discover special offers and save money when ordering food.\n\nAcceptance Criteria:\n- The system sends a notification about the daily special at 11:30 AM.\n- The notification displays the name of the discounted food item.\n- The notification displays the discount information.\n- The student can open the notification to view the offer details.\n- The system only displays currently valid offers.",
+      "groupId": "216232d1-38fb-4a15-ae9f-09ce5ccdf316",
       "status": "todo",
       "type": "User Story",
       "priority": "Medium",
       "owner": ""
     },
     {
-      "id": "4c0bbc36-5473-4a21-be3f-be702a8b0f35",
-      "title": "US004 - Mark Food as Sold Out",
-      "description": "As a Chef, I want to mark a food item as sold out, so that students cannot order unavailable food.\n\nAcceptance Criteria:\n- The Chef can mark an item as sold out.\n- The system updates its availability on the student menu.\n- Students cannot submit orders containing sold-out items.\n- The kitchen display shows the updated status.",
-      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
+      "id": "f1acc714-cc1d-410b-9011-0fcfffeb45c3",
+      "title": "US004 – Mark Food as Sold Out",
+      "description": "As a Chef, I want to mark food items as sold out, so that students cannot order unavailable food items.\n\nAcceptance Criteria:\n- The Chef can view the food items on the kitchen management interface.\n- The Chef can mark a food item as sold out.\n- The system updates the item's availability status on the student menu within 2 seconds.\n- Students cannot add sold-out items to new orders.\n- The kitchen display shows the updated sold-out status.",
+      "groupId": "216232d1-38fb-4a15-ae9f-09ce5ccdf316",
       "status": "todo",
       "type": "User Story",
       "priority": "High",
       "owner": ""
     },
     {
-      "id": "d45b6a0d-f252-4eed-882a-9f4734cc1043",
-      "title": "US005 - Manage Kitchen Orders",
-      "description": "As a Cafeteria Manager, I want to view incoming student orders on the kitchen display, so that staff can prepare orders efficiently.\n\nAcceptance Criteria:\n- The kitchen display shows incoming orders.\n- Each order displays its items and quantities.\n- Staff can view order details.\n- The kitchen display continues operating offline for at least 10 minutes.\n- The system synchronizes data when the internet connection returns.",
-      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
+      "id": "f2ea7a7d-9e6a-4400-9e5c-1df065e686ce",
+      "title": "US005 – Manage Kitchen Orders",
+      "description": "As a Cafeteria Manager, I want to view incoming food orders on the kitchen display, so that staff can prepare orders efficiently.\n\nAcceptance Criteria:\n- The kitchen display shows incoming orders and their items.\n- Staff can view order details and quantities.\n- The kitchen display works offline for at least 10 minutes.\n- The system synchronizes order data when the internet returns.",
+      "groupId": "216232d1-38fb-4a15-ae9f-09ce5ccdf316",
       "status": "todo",
       "type": "User Story",
       "priority": "High",
       "owner": ""
     },
     {
-      "id": "e202572b-de50-4881-af1f-b356627e8cd2",
+      "id": "27e29af3-06d6-4b2d-afcf-b98ee556c7dc",
       "title": "NFR Epic 1: Reliability: The kitchen display must continue operating without crash",
       "description": "Reliability: The kitchen display must continue operating without crashing for at least 10 minutes when the internet connection is lost and synchronize data when the connection returns.",
-      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
+      "groupId": "216232d1-38fb-4a15-ae9f-09ce5ccdf316",
       "status": "todo",
       "type": "Epic",
       "priority": "Medium",
       "owner": ""
     },
     {
-      "id": "18e0a49f-0142-46e1-8ff5-5ff5da5516d3",
+      "id": "59d7b6c2-8285-4aa1-8e3d-cd680fc2555d",
       "title": "NFR Epic 2: Performance: The system must update sold-out item availability on the ",
       "description": "Performance: The system must update sold-out item availability on the student menu within 2 seconds after the Chef marks an item as sold out.",
-      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
+      "groupId": "216232d1-38fb-4a15-ae9f-09ce5ccdf316",
       "status": "todo",
       "type": "Epic",
       "priority": "Medium",
       "owner": ""
     },
     {
-      "id": "f715af94-64d7-4899-a845-20b0fbe2c782",
+      "id": "e5ff3fcb-5750-45fa-840b-dfeaeb5a62ae",
       "title": "NFR Epic 3: Safety: The system must accurately filter menu items based on selected",
       "description": "Safety: The system must accurately filter menu items based on selected allergens. When students select \"No Peanuts\", all items containing peanuts, including peanut butter cookies, must be excluded from the menu.",
-      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
+      "groupId": "216232d1-38fb-4a15-ae9f-09ce5ccdf316",
       "status": "todo",
       "type": "Epic",
       "priority": "Medium",
