@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:43:42.912Z",
+  "savedAt": "2026-11-28T07:44:53.596Z",
   "groups": [
     {
       "id": "6d8487ab-a4d9-491d-a54e-609fe089ce5d",
@@ -32,6 +32,16 @@
       "id": "ee610281-5e82-4e4d-90cc-e1d8c54ff0bc",
       "title": "US002 - Search Textbooks",
       "description": "As a Student, I want to search and filter textbook listings by title, ISBN, course, and price, so that I can find the books I need.\n\nAcceptance Criteria:\n- Students can search by title, ISBN, or course.\n- Students can filter by price and condition.\n- The system displays matching listings.\n- The system shows a message when no results are found.",
+      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": ""
+    },
+    {
+      "id": "e62d0759-69f3-433a-9bf7-31fec2d692b7",
+      "title": "US003 - Select Safe Exchange Zone",
+      "description": "As a Student, I want to select an approved Safe Exchange Zone before chatting with a seller, so that I can arrange a safer exchange.\n\nAcceptance Criteria:\n- The system displays approved Safe Exchange Zones.\n- Students must select a zone before starting a chat.\n- Chat is unavailable if no zone is selected.\n- The selected zone is shown in the conversation.",
       "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
       "status": "todo",
       "type": "User Story",
