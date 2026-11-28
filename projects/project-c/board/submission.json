@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:57:06.651Z",
+  "savedAt": "2026-11-28T08:02:37.091Z",
   "groups": [
     {
       "id": "6d8487ab-a4d9-491d-a54e-609fe089ce5d",
@@ -20,8 +20,8 @@
   "tickets": [
     {
       "id": "fd5d6bc8-ab19-4b1c-9d8a-3888a5a0c3ad",
-      "title": "US001 - Create Textbook Listing",
-      "description": "As a Student, I want to create a textbook listing by entering its details or scanning its barcode, so that other students can find my textbook.\n\nAcceptance Criteria:\n- Students can enter the title, ISBN, condition, and price.\n- Students can scan the barcode using a phone camera.\n- The system displays scanned information for confirmation.\n- Students can publish a listing when all required details are provided.",
+      "title": "US001 - Place Food Order",
+      "description": "As a Student, I want to order food using my phone while walking to the cafeteria, so that I can avoid waiting in long queues.\n\nAcceptance Criteria:\n- Students can view the cafeteria menu on their phones.\n- Students can select food items and quantities.\n- The system displays the order summary and total price.\n- Students can submit their orders.\n- The kitchen display shows incoming orders.",
       "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
       "status": "todo",
       "type": "User Story",
@@ -30,8 +30,8 @@
     },
     {
       "id": "ee610281-5e82-4e4d-90cc-e1d8c54ff0bc",
-      "title": "US002 - Search Textbooks",
-      "description": "As a Student, I want to search and filter textbook listings by title, ISBN, course, and price, so that I can find the books I need.\n\nAcceptance Criteria:\n- Students can search by title, ISBN, or course.\n- Students can filter by price and condition.\n- The system displays matching listings.\n- The system shows a message when no results are found.",
+      "title": "US002 - Filter Menu by Allergens",
+      "description": "As a Student with a nut allergy, I want to filter menu items by allergens, so that I can avoid unsafe food.\n\nAcceptance Criteria:\n- Students can select the \"No Peanuts\" filter.\n- The system hides all items containing peanuts.\n- Peanut butter cookies are excluded from the filtered menu.\n- Students can view allergen information for each item.",
       "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
       "status": "todo",
       "type": "User Story",
@@ -40,28 +40,18 @@
     },
     {
       "id": "e62d0759-69f3-433a-9bf7-31fec2d692b7",
-      "title": "US003 - Select Safe Exchange Zone",
-      "description": "As a Student, I want to select an approved Safe Exchange Zone before chatting with a seller, so that I can arrange a safer exchange.\n\nAcceptance Criteria:\n- The system displays approved Safe Exchange Zones.\n- Students must select a zone before starting a chat.\n- Chat is unavailable if no zone is selected.\n- The selected zone is shown in the conversation.",
+      "title": "US003 - Receive Discount Notifications",
+      "description": "As a Student, I want to receive notifications about daily special discounts, so that I can discover available offers.\n\nAcceptance Criteria:\n- The system sends a notification at 11:30 AM.\n- The notification displays the daily special.\n- The notification includes discount information.\n- Students can open the notification to view the offer.",
       "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
       "status": "todo",
       "type": "User Story",
-      "priority": "High",
+      "priority": "Medium",
       "owner": ""
     },
     {
       "id": "4c0bbc36-5473-4a21-be3f-be702a8b0f35",
-      "title": "US004 - Place a Bid",
-      "description": "As a Student, I want to place a bid on an auction listing, so that I can compete to buy a used textbook.\n\nAcceptance Criteria:\n- The system displays the current highest bid and auction end time.\n- Students can submit a bid higher than the current bid.\n- The system rejects bids that are too low or invalid.\n- The system updates and displays the highest bid.",
-      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
-      "status": "todo",
-      "type": "User Story",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "d45b6a0d-f252-4eed-882a-9f4734cc1043",
-      "title": "US005 - Verify Student Accounts",
-      "description": "As a Student Union Administrator, I want to review student account verification, so that only students with valid .edu email addresses can use CampusLoop.\n\nAcceptance Criteria:\n- Students must register with a .edu email address.\n- The system sends a verification email.\n- Students must verify their email before accessing the marketplace.\n- The administrator can view account verification status.",
+      "title": "US004 - Mark Food as Sold Out",
+      "description": "As a Chef, I want to mark a food item as sold out, so that students cannot order unavailable food.\n\nAcceptance Criteria:\n- The Chef can mark an item as sold out.\n- The system updates its availability on the student menu.\n- Students cannot submit orders containing sold-out items.\n- The kitchen display shows the updated status.",
       "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
       "status": "todo",
       "type": "User Story",
@@ -69,9 +59,19 @@
       "owner": ""
     },
     {
-      "id": "4b4e8683-803d-4ab7-a208-a2a3f57182b1",
-      "title": "NFR Epic 1: Security: The system must verify student accounts using valid .edu ema",
-      "description": "Security: The system must verify student accounts using valid .edu email addresses and prevent unauthorized users from accessing the marketplace.",
+      "id": "d45b6a0d-f252-4eed-882a-9f4734cc1043",
+      "title": "US005 - Manage Kitchen Orders",
+      "description": "As a Cafeteria Manager, I want to view incoming student orders on the kitchen display, so that staff can prepare orders efficiently.\n\nAcceptance Criteria:\n- The kitchen display shows incoming orders.\n- Each order displays its items and quantities.\n- Staff can view order details.\n- The kitchen display continues operating offline for at least 10 minutes.\n- The system synchronizes data when the internet connection returns.",
+      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": ""
+    },
+    {
+      "id": "e202572b-de50-4881-af1f-b356627e8cd2",
+      "title": "NFR Epic 1: Reliability: The kitchen display must continue operating without crash",
+      "description": "Reliability: The kitchen display must continue operating without crashing for at least 10 minutes when the internet connection is lost and synchronize data when the connection returns.",
       "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
       "status": "todo",
       "type": "Epic",
@@ -79,9 +79,9 @@
       "owner": ""
     },
     {
-      "id": "d099c14e-a034-4ef9-9937-49718aaccba4",
-      "title": "NFR Epic 2: Safety: The system must require users to select an approved Safe Excha",
-      "description": "Safety: The system must require users to select an approved Safe Exchange Zone before they can start chatting about a transaction.",
+      "id": "18e0a49f-0142-46e1-8ff5-5ff5da5516d3",
+      "title": "NFR Epic 2: Performance: The system must update sold-out item availability on the ",
+      "description": "Performance: The system must update sold-out item availability on the student menu within 2 seconds after the Chef marks an item as sold out.",
       "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
       "status": "todo",
       "type": "Epic",
@@ -89,9 +89,9 @@
       "owner": ""
     },
     {
-      "id": "6dac53d5-b198-4a2d-97ae-d61f3cf9b402",
-      "title": "NFR Epic 3: Usability: The system should provide an easy-to-use interface that all",
-      "description": "Usability: The system should provide an easy-to-use interface that allows students to scan textbook barcodes using their phone cameras and search for items conveniently.",
+      "id": "f715af94-64d7-4899-a845-20b0fbe2c782",
+      "title": "NFR Epic 3: Safety: The system must accurately filter menu items based on selected",
+      "description": "Safety: The system must accurately filter menu items based on selected allergens. When students select \"No Peanuts\", all items containing peanuts, including peanut butter cookies, must be excluded from the menu.",
       "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
       "status": "todo",
       "type": "Epic",
