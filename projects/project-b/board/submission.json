@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:25:43.080Z",
+  "savedAt": "2026-11-28T07:34:00.800Z",
   "groups": [
     {
       "id": "6d8487ab-a4d9-491d-a54e-609fe089ce5d",
@@ -17,88 +17,7 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [
-    {
-      "id": "33c27019-7911-4d0d-b1b9-239c091c5f1d",
-      "title": "US001 - Check Course Prerequisites",
-      "description": "As a Student, I want to check a course's prerequisites, so that I know whether I am eligible to take it.\n\nAcceptance Criteria:\n- The system displays the prerequisites of the selected course.\n- The system checks the student's completed courses.\n- The system indicates whether the student meets the prerequisites.\n- If prerequisites are missing, the system displays a clear warning.",
-      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
-      "status": "todo",
-      "type": "User Story",
-      "priority": "High",
-      "owner": ""
-    },
-    {
-      "id": "6f738fbc-ff73-44d1-bb1a-8ce2f0001c05",
-      "title": "US002 - Plan Academic Schedule",
-      "description": "As a Student, I want to drag and drop courses into a calendar, so that I can plan my academic schedule.\n\nAcceptance Criteria:\n- The system displays a calendar for academic planning.\n- Students can drag and drop courses into the calendar.\n- The system displays the selected courses on the calendar.\n- The system warns students when they select a class scheduled at 8:00 AM.",
-      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
-      "status": "todo",
-      "type": "User Story",
-      "priority": "High",
-      "owner": ""
-    },
-    {
-      "id": "bf1b9261-818c-4ac3-a715-872d13b49da3",
-      "title": "US003 - View Course Availability",
-      "description": "As a Student, I want to view course availability, so that I can choose courses with available seats.\n\nAcceptance Criteria:\n- The system displays the current seat availability for each course.\n- The system retrieves availability from the live database.\n- The system indicates when a course is full.\n- Students cannot enroll in a course that is full.",
-      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
-      "status": "todo",
-      "type": "User Story",
-      "priority": "High",
-      "owner": ""
-    },
-    {
-      "id": "c7fa1834-5d02-45cc-8d4d-ee260949458d",
-      "title": "US004 - Override Course Prerequisites",
-      "description": "As an Advisor, I want to override course prerequisites when special permission is granted, so that I can support students with exceptional circumstances.\n\nAcceptance Criteria:\n- Only authorized advisors can override prerequisites.\n- The advisor must provide a reason for the override.\n- The system records the advisor, student, course, and time of the override.\n- The system displays a confirmation after a successful override.",
-      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
-      "status": "todo",
-      "type": "User Story",
-      "priority": "High",
-      "owner": ""
-    },
-    {
-      "id": "d657e481-9227-4869-b604-8ec347a72349",
-      "title": "US005 - View Academic Roadmap",
-      "description": "As a Student, I want to view and manage my four-year academic roadmap, so that I can plan my future courses.\n\nAcceptance Criteria:\n- The system allows students to add courses to their four-year roadmap.\n- Students can view courses planned for each academic year.\n- The system allows students to update or remove planned courses.\n- The system displays a notice when course availability is unknown.",
-      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
-      "status": "todo",
-      "type": "User Story",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "039c0e1f-4d4d-4393-a55a-2dfe06f0d6f9",
-      "title": "NFR Epic 1: Security: The system must protect student data and ensure that student",
-      "description": "Security: The system must protect student data and ensure that students can only access their own academic schedules. Unauthorized access to another student's schedule must be prevented.",
-      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
-      "status": "todo",
-      "type": "Epic",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "3f0ffe55-b7fb-4dfd-9373-014c163eb0a8",
-      "title": "NFR Epic 2: Auditability: The system must record every manual prerequisite overrid",
-      "description": "Auditability: The system must record every manual prerequisite override, including the advisor's identity, the affected student, the course, and the time of the action. These records must be available for auditing.",
-      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
-      "status": "todo",
-      "type": "Epic",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "55b039eb-c55c-496a-be7e-0bef10953a5a",
-      "title": "NFR Epic 3: Usability: The system must provide a user-friendly interface that allo",
-      "description": "Usability: The system must provide a user-friendly interface that allows students to easily view the course catalog and drag and drop courses into a calendar to plan their academic schedules.",
-      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
-      "status": "todo",
-      "type": "Epic",
-      "priority": "Medium",
-      "owner": ""
-    }
-  ],
+  "tickets": [],
   "analysis": {
     "ambiguity1": "The requirement is vague because it does not specify which .edu email domains are accepted or how the system verifies email ownership. The system needs clear rules for email validation and account verification.",
     "ambiguity2": "The requirement is vague because it does not specify the complete list of approved Safe Exchange Zones, how users select a location, or what happens if no suitable zone is available. The system needs clear rules for selecting and managing safe exchange locations.",
