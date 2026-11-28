@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:44:53.596Z",
+  "savedAt": "2026-11-28T07:46:36.033Z",
   "groups": [
     {
       "id": "6d8487ab-a4d9-491d-a54e-609fe089ce5d",
@@ -46,6 +46,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "High",
+      "owner": ""
+    },
+    {
+      "id": "4c0bbc36-5473-4a21-be3f-be702a8b0f35",
+      "title": "US004 - Place a Bid",
+      "description": "As a Student, I want to place a bid on an auction listing, so that I can compete to buy a used textbook.\n\nAcceptance Criteria:\n- The system displays the current highest bid and auction end time.\n- Students can submit a bid higher than the current bid.\n- The system rejects bids that are too low or invalid.\n- The system updates and displays the highest bid.",
+      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
       "owner": ""
     }
   ],
