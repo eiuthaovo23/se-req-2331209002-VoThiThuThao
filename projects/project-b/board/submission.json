@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:46:36.033Z",
+  "savedAt": "2026-11-28T07:48:11.119Z",
   "groups": [
     {
       "id": "6d8487ab-a4d9-491d-a54e-609fe089ce5d",
@@ -56,6 +56,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "d45b6a0d-f252-4eed-882a-9f4734cc1043",
+      "title": "US005 - Verify Student Accounts",
+      "description": "As a Student Union Administrator, I want to review student account verification, so that only students with valid .edu email addresses can use CampusLoop.\n\nAcceptance Criteria:\n- Students must register with a .edu email address.\n- The system sends a verification email.\n- Students must verify their email before accessing the marketplace.\n- The administrator can view account verification status.",
+      "groupId": "f696cf7b-17af-4df9-9a62-5356e8a6bde0",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
       "owner": ""
     }
   ],
